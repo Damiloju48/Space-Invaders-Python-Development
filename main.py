@@ -1,9 +1,19 @@
-
 import pygame
+
+# Window settings
+WIDTH = 500
+HEIGHT = 500
+
+# Colours
+BACKGROUND = (10, 12, 24)
+PLAYER_COLOUR = (80, 220, 140)
 
 pygame.init()
 
-screen = pygame.display.set_mode([500, 500])
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("COM4008 Movement Prototype")
+
+clock = pygame.time.Clock()
 
 running = True
 
@@ -12,13 +22,15 @@ while running:
         if event.type == pygame.QUIT:
             running = False
 
-    # Black background
-    screen.fill([0, 0, 0])
+    # Draw background
+    screen.fill(BACKGROUND)
 
-    # Green character
-    pygame.draw.circle(screen, (0, 255, 0), (250, 250), 75)
+    # Draw player placeholder
+    pygame.draw.circle(screen, PLAYER_COLOUR, (250, 420), 25)
 
     pygame.display.flip()
 
+    # Limit game to 60 frames per second
+    clock.tick(60)
+
 pygame.quit()
-pygame.display.quit()
