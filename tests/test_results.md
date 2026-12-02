@@ -1,18 +1,17 @@
 
-# Initial Prototype - Testing Results
+# Space Invaders - Testing Results
 
 ## Project
 COM4008 - Space Invaders
-
-## Prototype Version
-Version 1 - Original Green Circle Prototype
 
 ## Test Environment
 - Python 3.12
 - Pygame 2.6.1
 - Visual Studio Code
 
-## Test Cases
+---
+
+## Revision 1 - Initial Green Circle Prototype
 
 | Test ID | Test Description | Expected Result | Actual Result | Status |
 |---|---|---|---|---|
@@ -21,10 +20,39 @@ Version 1 - Original Green Circle Prototype
 | TC003 | Display player placeholder | Green circle appears centrally | Green circle displayed centrally | PASS |
 | TC004 | Close game window | Game closes correctly | Window closed successfully | PASS |
 
-## Testing Summary
-
+### Testing Summary
 The initial Pygame prototype successfully launched and displayed a black 500 x 500 window with a green circular player placeholder.
 
 All four initial test cases passed successfully.
 
-The prototype provides the starting point for further development.
+---
+
+## Revision 2 - Updated Visual Prototype
+
+| Test ID | Test Description | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| TC005 | Launch updated game | Game window opens | Game window opened successfully | PASS |
+| TC006 | Display background | Dark navy background appears | Dark navy background displayed | PASS |
+| TC007 | Display player placeholder | Smaller green circle appears near bottom centre | Smaller green circle displayed correctly | PASS |
+| TC008 | Close game window | Game closes correctly | Game window closed successfully | PASS |
+
+### Testing Summary
+The second revision updated the background colour, reduced the size of the player placeholder and moved it towards the bottom of the screen.
+
+The updated prototype launched and displayed correctly.
+
+---
+
+## Revision 3 - Player Cannon
+
+| Test ID | Test Description | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| TC009 | Launch game with player cannon | Game window opens | Game window opened successfully | PASS |
+| TC010 | Display player cannon | Green cannon appears near bottom centre | Green cannon displayed correctly | PASS |
+| TC011 | Close game window | Game closes correctly | Game closed successfully | PASS |
+
+### Testing Summary
+The third revision replaced the circular player placeholder with a green pixel-style cannon using Pygame rectangle drawing commands.
+
+The cannon appeared correctly near the bottom centre of the game window.
+

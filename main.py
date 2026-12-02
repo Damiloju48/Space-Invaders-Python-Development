@@ -1,3 +1,4 @@
+
 import pygame
 
 # Window settings
@@ -11,9 +12,7 @@ PLAYER_COLOUR = (80, 220, 140)
 pygame.init()
 
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("COM4008 Movement Prototype")
-
-clock = pygame.time.Clock()
+pygame.display.set_caption("Space Invaders")
 
 running = True
 
@@ -25,12 +24,11 @@ while running:
     # Draw background
     screen.fill(BACKGROUND)
 
-    # Draw player placeholder
-    pygame.draw.circle(screen, PLAYER_COLOUR, (250, 420), 25)
+    # Draw player cannon
+    pygame.draw.rect(screen, PLAYER_COLOUR, (225, 440, 50, 10))
+    pygame.draw.rect(screen, PLAYER_COLOUR, (235, 430, 30, 10))
+    pygame.draw.rect(screen, PLAYER_COLOUR, (245, 420, 10, 10))
 
     pygame.display.flip()
-
-    # Limit game to 60 frames per second
-    clock.tick(60)
 
 pygame.quit()
