@@ -56,3 +56,12 @@ The third revision replaced the circular player placeholder with a green pixel-s
 
 The cannon appeared correctly near the bottom centre of the game window.
 
+## Revision 4 - Player Movement
+
+| Test ID | Test Description | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| TC012 | Launch game | Game window opens | Game window opened successfully | PASS |
+| TC013 | Move left | Cannon moves left | Cannon moved left successfully | PASS |
+| TC014 | Move right | Cannon moves right | Cannon moved right successfully | PASS |
+| TC015 | Left screen boundary | Cannon stays inside screen | Cannon stayed inside screen | PASS |
+| TC016 | Right screen boundary | Cannon stays inside screen | Cannon stayed inside screen | PASS |
