@@ -23,6 +23,10 @@ player_x = 250
 # Bullet list
 bullets = []
 
+# Invader positions
+invaders = []
+invaders.append([100, 80])
+
 running = True
 
 while running:
@@ -59,9 +63,14 @@ while running:
     pygame.draw.rect(screen, PLAYER_COLOUR, (player_x - 15, 430, 30, 10))
     pygame.draw.rect(screen, PLAYER_COLOUR, (player_x - 5, 420, 10, 10))
 
-    # Draw bullets
+       # Draw bullets
     for bullet in bullets:
         pygame.draw.rect(screen, BULLET_COLOUR, (bullet[0] - 2, bullet[1], 4, 10))
+
+    # Draw invaders
+    for invader in invaders:
+        pygame.draw.rect(screen, (255, 80, 80), (invader[0], invader[1], 30, 20))
+
 
     pygame.display.flip()
     clock.tick(60)

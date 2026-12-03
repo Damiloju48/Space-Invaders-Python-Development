@@ -76,3 +76,11 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC019 | Multiple bullets | Multiple bullets can appear on screen | Multiple bullets appeared successfully | PASS |
 | TC020 | Bullet reaches top | Bullet disappears off screen | Bullet disappeared successfully | PASS |
 | TC021 | Player movement | Cannon still moves left and right | Cannon moved in both directions | PASS |
+
+## Revision 6 – Add First Invader
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC022 | Launch game | First invader appears on screen | Passed |
+| TC023 | Player movement | Player still moves left and right | Passed |
+| TC024 | Shooting | Player can still fire bullets | Passed |
