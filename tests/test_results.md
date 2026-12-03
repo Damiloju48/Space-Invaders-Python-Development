@@ -65,3 +65,14 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC014 | Move right | Cannon moves right | Cannon moved right successfully | PASS |
 | TC015 | Left screen boundary | Cannon stays inside screen | Cannon stayed inside screen | PASS |
 | TC016 | Right screen boundary | Cannon stays inside screen | Cannon stayed inside screen | PASS |
+
+
+## Revision 5 - Player Shooting
+
+| Test ID | Test Description | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| TC017 | Press Space | A bullet fires | Bullet fired successfully | PASS |
+| TC018 | Bullet movement | Bullet travels upwards | Bullet travelled upwards | PASS |
+| TC019 | Multiple bullets | Multiple bullets can appear on screen | Multiple bullets appeared successfully | PASS |
+| TC020 | Bullet reaches top | Bullet disappears off screen | Bullet disappeared successfully | PASS |
+| TC021 | Player movement | Cannon still moves left and right | Cannon moved in both directions | PASS |
