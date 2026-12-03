@@ -26,6 +26,10 @@ bullets = []
 # Invader positions
 invaders = []
 invaders.append([100, 80])
+invaders.append([180, 80])
+invaders.append([260, 80])
+invaders.append([340, 80])
+invaders.append([420, 80])
 
 running = True
 

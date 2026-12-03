@@ -84,3 +84,11 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC022 | Launch game | First invader appears on screen | Passed |
 | TC023 | Player movement | Player still moves left and right | Passed |
 | TC024 | Shooting | Player can still fire bullets | Passed |
+
+## Revision 7 - Add Multiple Invaders
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC025 | Launch game | Five invaders appear across the screen | Passed |
+| TC026 | Player movement | Player can still move left and right | Passed |
+| TC027 | Player shooting | Player can still fire multiple bullets | Passed |
