@@ -1,7 +1,7 @@
 
 import pygame
 
-# Window settings
+# Screen settings
 WIDTH = 500
 HEIGHT = 500
 
@@ -51,7 +51,7 @@ while running:
     # Remove bullets off the screen
     bullets = [bullet for bullet in bullets if bullet[1] > 0]
 
-    # Draw background
+    # Background
     screen.fill(BACKGROUND)
 
     # Draw player cannon
