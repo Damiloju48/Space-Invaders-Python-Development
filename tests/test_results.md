@@ -92,3 +92,11 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC025 | Launch game | Five invaders appear across the screen | Passed |
 | TC026 | Player movement | Player can still move left and right | Passed |
 | TC027 | Player shooting | Player can still fire multiple bullets | Passed |
+
+## Revision 8 - Add Alien Sprites
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC028 | Launch game | Five alien sprites appear | Passed |
+| TC029 | Display images | Alien images load correctly | Passed |
+| TC030 | Player movement and shooting | Existing controls still work | Passed |

@@ -12,6 +12,18 @@ BULLET_COLOUR = (255, 255, 255)
 
 pygame.init()
 
+# Load alien images
+alien_crab = pygame.image.load("images/alien_crab.png")
+alien_squid = pygame.image.load("images/alien_squid.png")
+alien_octopus = pygame.image.load("images/Alien.png")
+
+# Resize alien images
+alien_crab = pygame.transform.scale(alien_crab, (40, 40))
+alien_squid = pygame.transform.scale(alien_squid, (40, 40))
+alien_octopus = pygame.transform.scale(alien_octopus, (40, 40))
+
+
+
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 pygame.display.set_caption("Space Invaders")
 
@@ -73,7 +85,7 @@ while running:
 
     # Draw invaders
     for invader in invaders:
-        pygame.draw.rect(screen, (255, 80, 80), (invader[0], invader[1], 30, 20))
+        screen.blit(alien_crab, (invader[0], invader[1]))
 
 
     pygame.display.flip()
