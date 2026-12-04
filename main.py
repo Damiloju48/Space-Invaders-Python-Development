@@ -18,9 +18,9 @@ alien_squid = pygame.image.load("images/alien_squid.png")
 alien_octopus = pygame.image.load("images/Alien.png")
 
 # Resize alien images
-alien_crab = pygame.transform.scale(alien_crab, (40, 40))
-alien_squid = pygame.transform.scale(alien_squid, (40, 40))
-alien_octopus = pygame.transform.scale(alien_octopus, (40, 40))
+alien_crab = pygame.transform.scale(alien_crab, (50, 50))
+alien_squid = pygame.transform.scale(alien_squid, (55, 55))
+alien_octopus = pygame.transform.scale(alien_octopus, (55, 55))
 
 
 
@@ -42,6 +42,9 @@ invaders.append([180, 80])
 invaders.append([260, 80])
 invaders.append([340, 80])
 invaders.append([420, 80])
+
+# Alien images for each invader
+alien_images = [alien_crab, alien_squid, alien_octopus, alien_crab, alien_squid]
 
 running = True
 
@@ -83,9 +86,9 @@ while running:
     for bullet in bullets:
         pygame.draw.rect(screen, BULLET_COLOUR, (bullet[0] - 2, bullet[1], 4, 10))
 
-    # Draw invaders
-    for invader in invaders:
-        screen.blit(alien_crab, (invader[0], invader[1]))
+        # Draw invaders
+    for i in range(len(invaders)):
+        screen.blit(alien_images[i], (invaders[i][0], invaders[i][1]))
 
 
     pygame.display.flip()

@@ -100,3 +100,12 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC028 | Launch game | Five alien sprites appear | Passed |
 | TC029 | Display images | Alien images load correctly | Passed |
 | TC030 | Player movement and shooting | Existing controls still work | Passed |
+
+## Revision 9 - Improve Alien Graphics
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC031 | Launch game | Alien sprites display correctly | Passed |
+| TC032 | Background transparency | No white backgrounds visible | Passed |
+| TC033 | Alien sizing | All three alien designs display at suitable sizes | Passed |
+| TC034 | Player controls | Player can move left/right and shoot bullets | Passed |
