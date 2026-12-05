@@ -109,3 +109,11 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC032 | Background transparency | No white backgrounds visible | Passed |
 | TC033 | Alien sizing | All three alien designs display at suitable sizes | Passed |
 | TC034 | Player controls | Player can move left/right and shoot bullets | Passed |
+
+## Revision 10 - Add Invader Movement
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC035 | Launch game | Game launches successfully with invaders visible | Passed |
+| TC036 | Invader movement | All five invaders move horizontally to the right | Passed |
+| TC037 | Multiple invaders | All five invaders move independently in the game | Passed |

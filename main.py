@@ -43,6 +43,10 @@ invaders.append([260, 80])
 invaders.append([340, 80])
 invaders.append([420, 80])
 
+# Invader movement settings
+invader_speed = 2
+invader_direction = 1
+
 # Alien images for each invader
 alien_images = [alien_crab, alien_squid, alien_octopus, alien_crab, alien_squid]
 
@@ -58,6 +62,10 @@ while running:
             if event.key == pygame.K_SPACE:
                 bullets.append([player_x, 420])
 
+    # Move invaders
+    for invader in invaders:
+        invader[0] += invader_speed * invader_direction
+    
     # Move player
     keys = pygame.key.get_pressed()
 
