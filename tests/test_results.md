@@ -117,3 +117,10 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC035 | Launch game | Game launches successfully with invaders visible | Passed |
 | TC036 | Invader movement | All five invaders move horizontally to the right | Passed |
 | TC037 | Multiple invaders | All five invaders move independently in the game | Passed |
+
+## Revision 11 - Add Right-Edge Detection
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC038 | Right-edge detection | Invaders reverse direction when reaching the right edge | Passed |
+| TC039 | Movement speed | Invaders move smoothly at the adjusted speed | Passed |

@@ -44,7 +44,7 @@ invaders.append([340, 80])
 invaders.append([420, 80])
 
 # Invader movement settings
-invader_speed = 2
+invader_speed = 1
 invader_direction = 1
 
 # Alien images for each invader
@@ -65,6 +65,10 @@ while running:
     # Move invaders
     for invader in invaders:
         invader[0] += invader_speed * invader_direction
+
+        # Check right edge
+    if invader[0] >= WIDTH - 50:
+        invader_direction = -1
     
     # Move player
     keys = pygame.key.get_pressed()
