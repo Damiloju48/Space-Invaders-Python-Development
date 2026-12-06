@@ -121,6 +121,12 @@ while running:
         invader_rects.append(invader_rect)
         screen.blit(alien_images[i], (invaders[i][0], invaders[i][1]))
 
+        # Check for bullet and invader collisions
+    for bullet_rect in bullet_rects:
+        for invader_rect in invader_rects:
+            if bullet_rect.colliderect(invader_rect):
+                print("Collision detected!")
+
 
     pygame.display.flip()
     clock.tick(60)

@@ -141,3 +141,11 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC044 | Invader rectangles | Collision rectangles are created for all five invaders | Passed |
 | TC045 | Gameplay check | Aliens, player movement and shooting still work | Passed |
 
+## Revision 14 - Add Bullet and Invader Collision Detection
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC046 | Bullet collision | Bullet collision with an invader is detected | Passed |
+| TC047 | Collision message | Terminal displays a message when a bullet hits an invader | Passed |
+| TC048 | Gameplay check | Player movement and invader movement still work | Passed |
+
