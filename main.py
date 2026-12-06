@@ -35,6 +35,10 @@ player_x = 250
 # Bullet list
 bullets = []
 
+# Bullet collision rectangles
+bullet_rects = []
+
+
 # Invader positions
 invaders = []
 invaders.append([100, 80])
@@ -83,9 +87,16 @@ while running:
     if keys[pygame.K_RIGHT] and player_x < 475:
         player_x += 5
 
-    # Move bullets upwards
+       # Move bullets upwards
+    bullet_rects = []
+
     for bullet in bullets:
         bullet[1] -= 5
+
+        # Create bullet collision rectangle
+        bullet_rect = pygame.Rect(bullet[0] - 2, bullet[1], 4, 10)
+        bullet_rects.append(bullet_rect)
+
 
     # Remove bullets off the screen
     bullets = [bullet for bullet in bullets if bullet[1] > 0]
@@ -102,8 +113,12 @@ while running:
     for bullet in bullets:
         pygame.draw.rect(screen, BULLET_COLOUR, (bullet[0] - 2, bullet[1], 4, 10))
 
-        # Draw invaders
+      # Draw invaders
+    invader_rects = []
+
     for i in range(len(invaders)):
+        invader_rect = pygame.Rect(invaders[i][0], invaders[i][1], 55, 55)
+        invader_rects.append(invader_rect)
         screen.blit(alien_images[i], (invaders[i][0], invaders[i][1]))
 
 

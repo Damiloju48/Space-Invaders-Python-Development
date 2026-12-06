@@ -132,3 +132,12 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC040 | Left-edge detection | Invaders reverse direction when reaching the left edge | Passed |
 | TC041 | Continuous movement | Invaders move repeatedly from left to right and back | Passed |
 | TC042 | Player controls | Player movement and shooting still work | Passed |
+
+## Revision 13 - Add Collision Rectangles
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC043 | Bullet rectangles | Collision rectangles are created for bullets | Passed |
+| TC044 | Invader rectangles | Collision rectangles are created for all five invaders | Passed |
+| TC045 | Gameplay check | Aliens, player movement and shooting still work | Passed |
+
