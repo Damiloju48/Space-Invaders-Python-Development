@@ -62,13 +62,17 @@ while running:
             if event.key == pygame.K_SPACE:
                 bullets.append([player_x, 420])
 
-    # Move invaders
+       # Move invaders
     for invader in invaders:
         invader[0] += invader_speed * invader_direction
 
-        # Check right edge
-    if invader[0] >= WIDTH - 50:
+    # Check right edge
+    if max(invader[0] for invader in invaders) >= WIDTH - 50:
         invader_direction = -1
+
+    # Check left edge
+    if min(invader[0] for invader in invaders) <= 0:
+        invader_direction = 1
     
     # Move player
     keys = pygame.key.get_pressed()

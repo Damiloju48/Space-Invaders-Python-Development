@@ -124,3 +124,11 @@ The cannon appeared correctly near the bottom centre of the game window.
 |---|---|---|---|
 | TC038 | Right-edge detection | Invaders reverse direction when reaching the right edge | Passed |
 | TC039 | Movement speed | Invaders move smoothly at the adjusted speed | Passed |
+
+## Revision 12 - Add Left-Edge Detection
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC040 | Left-edge detection | Invaders reverse direction when reaching the left edge | Passed |
+| TC041 | Continuous movement | Invaders move repeatedly from left to right and back | Passed |
+| TC042 | Player controls | Player movement and shooting still work | Passed |
