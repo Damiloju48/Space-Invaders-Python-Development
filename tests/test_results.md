@@ -149,3 +149,10 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC047 | Collision message | Terminal displays a message when a bullet hits an invader | Passed |
 | TC048 | Gameplay check | Player movement and invader movement still work | Passed |
 
+## Revision 15 - Remove Invaders When Hit
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC049 | Shoot invader | Invader disappears when hit by a bullet | Passed |
+| TC050 | Multiple invaders | Other invaders remain after one is destroyed | Passed |
+| TC051 | Gameplay check | Remaining invaders continue moving | Passed |
