@@ -185,3 +185,11 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC062 | Bullet removal | Enemy bullet disappears after hitting player | Passed |
 | TC063 | Multiple collisions | Each bullet registers only one hit | Passed |
 
+## Revision 19 - Player Lives Display
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC064 | Initialise player lives | Player starts with 3 lives | Passed |
+| TC065 | Display lives counter | Lives: 3 appears in the top-left corner | Passed |
+| TC066 | Game launch | Game launches without errors after adding lives display | Passed |
+| TC067 | Gameplay check | Player movement and shooting continue working | Passed |

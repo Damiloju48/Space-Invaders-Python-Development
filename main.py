@@ -32,6 +32,9 @@ clock = pygame.time.Clock()
 # Player position
 player_x = 250
 
+# Player lives
+player_lives = 3
+
 # Bullet list
 bullets = []
 
@@ -122,6 +125,11 @@ while running:
 
     # Background
     screen.fill(BACKGROUND)
+
+        # Display player lives
+    font = pygame.font.Font(None, 30)
+    lives_text = font.render("Lives: " + str(player_lives), True, (255, 255, 255))
+    screen.blit(lives_text, (10, 10))
 
        # Create player collision rectangle
     player_rect = pygame.Rect(player_x - 25, 420, 50, 30)
