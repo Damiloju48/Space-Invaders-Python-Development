@@ -123,6 +123,9 @@ while running:
     # Background
     screen.fill(BACKGROUND)
 
+       # Create player collision rectangle
+    player_rect = pygame.Rect(player_x - 25, 420, 50, 30)
+   
     # Draw player cannon
     pygame.draw.rect(screen, PLAYER_COLOUR, (player_x - 25, 440, 50, 10))
     pygame.draw.rect(screen, PLAYER_COLOUR, (player_x - 15, 430, 30, 10))
@@ -152,6 +155,14 @@ while running:
                 del alien_images[i]
                 del bullets[bullet_index]
                 break
+
+                   # Check for enemy bullet and player collisions
+    for bullet in enemy_bullets[:]:
+        enemy_bullet_rect = pygame.Rect(bullet[0] - 2, bullet[1], 4, 10)
+
+        if enemy_bullet_rect.colliderect(player_rect):
+            print("Player hit!")
+            enemy_bullets.remove(bullet)
 
 
     pygame.display.flip()

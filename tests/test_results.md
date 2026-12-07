@@ -175,3 +175,13 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC057 | Enemy bullet movement | Enemy bullets travel downwards | Passed |
 | TC058 | Enemy bullet appearance | Enemy bullets appear red | Passed |
 | TC059 | Player shooting check | Player bullets still destroy invaders | Passed |
+
+## Revision 18 - Enemy Bullet Collision Detection
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC060 | Enemy bullet collision | Red bullet detects collision with player | Passed |
+| TC061 | Collision message | Terminal displays Player hit! | Passed |
+| TC062 | Bullet removal | Enemy bullet disappears after hitting player | Passed |
+| TC063 | Multiple collisions | Each bullet registers only one hit | Passed |
+
