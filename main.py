@@ -38,6 +38,12 @@ bullets = []
 # Bullet collision rectangles
 bullet_rects = []
 
+# Enemy bullet list
+enemy_bullets = []
+
+# Enemy shooting settings
+enemy_shoot_timer = 0
+enemy_shoot_delay = 60
 
 # Invader positions
 invaders = []
@@ -66,6 +72,17 @@ while running:
             if event.key == pygame.K_SPACE:
                 bullets.append([player_x, 420])
 
+             # Update enemy shooting timer
+    enemy_shoot_timer += 1
+
+    if enemy_shoot_timer >= enemy_shoot_delay:
+        enemy_shoot_timer = 0
+
+        if len(invaders) > 0:
+            shooter = invaders[0]
+            enemy_bullets.append([shooter[0] + 25, shooter[1] + 50])
+     
+     
        # Move invaders
     for invader in invaders:
         invader[0] += invader_speed * invader_direction
@@ -87,7 +104,7 @@ while running:
     if keys[pygame.K_RIGHT] and player_x < 475:
         player_x += 5
 
-       # Move bullets upwards
+          # Move bullets upwards
     bullet_rects = []
 
     for bullet in bullets:
@@ -97,7 +114,9 @@ while running:
         bullet_rect = pygame.Rect(bullet[0] - 2, bullet[1], 4, 10)
         bullet_rects.append(bullet_rect)
 
-
+    # Move enemy bullets downwards
+    for bullet in enemy_bullets:
+        bullet[1] += 5
     # Remove bullets off the screen
     bullets = [bullet for bullet in bullets if bullet[1] > 0]
 
@@ -112,6 +131,10 @@ while running:
        # Draw bullets
     for bullet in bullets:
         pygame.draw.rect(screen, BULLET_COLOUR, (bullet[0] - 2, bullet[1], 4, 10))
+
+            # Draw enemy bullets
+    for bullet in enemy_bullets:
+        pygame.draw.rect(screen, (255, 80, 80), (bullet[0] - 2, bullet[1], 4, 10))
 
       # Draw invaders
     invader_rects = []

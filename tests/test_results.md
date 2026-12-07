@@ -166,3 +166,12 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC053 | Fire multiple bullets | Multiple bullets travel upwards normally | Passed |
 | TC054 | Hit different invaders | Each hit removes the correct invader and bullet | Passed |
 | TC055 | Miss an invader | Bullet continues upwards and disappears off-screen | Passed |
+
+## Revision 17 - Invader Shooting
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC056 | Enemy shooting | Invaders fire bullets periodically | Passed |
+| TC057 | Enemy bullet movement | Enemy bullets travel downwards | Passed |
+| TC058 | Enemy bullet appearance | Enemy bullets appear red | Passed |
+| TC059 | Player shooting check | Player bullets still destroy invaders | Passed |
