@@ -121,12 +121,13 @@ while running:
         invader_rects.append(invader_rect)
         screen.blit(alien_images[i], (invaders[i][0], invaders[i][1]))
 
-           # Check for bullet and invader collisions
-    for bullet_rect in bullet_rects:
+         # Check for bullet and invader collisions
+    for bullet_index in range(len(bullet_rects)):
         for i in range(len(invader_rects)):
-            if bullet_rect.colliderect(invader_rects[i]):
+            if bullet_rects[bullet_index].colliderect(invader_rects[i]):
                 del invaders[i]
                 del alien_images[i]
+                del bullets[bullet_index]
                 break
 
 

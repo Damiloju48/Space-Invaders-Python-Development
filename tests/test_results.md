@@ -156,3 +156,13 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC049 | Shoot invader | Invader disappears when hit by a bullet | Passed |
 | TC050 | Multiple invaders | Other invaders remain after one is destroyed | Passed |
 | TC051 | Gameplay check | Remaining invaders continue moving | Passed |
+
+
+## Revision 16 - Remove Bullets After Collision
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC052 | Shoot an invader | Invader and bullet both disappear when hit | Passed |
+| TC053 | Fire multiple bullets | Multiple bullets travel upwards normally | Passed |
+| TC054 | Hit different invaders | Each hit removes the correct invader and bullet | Passed |
+| TC055 | Miss an invader | Bullet continues upwards and disappears off-screen | Passed |
