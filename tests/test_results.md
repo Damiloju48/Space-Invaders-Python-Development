@@ -193,3 +193,13 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC065 | Display lives counter | Lives: 3 appears in the top-left corner | Passed |
 | TC066 | Game launch | Game launches without errors after adding lives display | Passed |
 | TC067 | Gameplay check | Player movement and shooting continue working | Passed |
+
+## Revision 20 - Player Lives Decrease
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC068 | First enemy hit | Player lives decrease from 3 to 2 | Passed |
+| TC069 | Second enemy hit | Player lives decrease from 2 to 1 | Passed |
+| TC070 | Third enemy hit | Player lives decrease from 1 to 0 | Passed |
+| TC071 | Multiple enemy hits | Each bullet reduces lives only once | Passed |
+| TC072 | Lives display | Lives counter updates after each hit | Passed |

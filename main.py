@@ -169,8 +169,11 @@ while running:
         enemy_bullet_rect = pygame.Rect(bullet[0] - 2, bullet[1], 4, 10)
 
         if enemy_bullet_rect.colliderect(player_rect):
+            player_lives -= 1
             print("Player hit!")
             enemy_bullets.remove(bullet)
+
+            
 
 
     pygame.display.flip()
