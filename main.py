@@ -35,6 +35,7 @@ player_x = 250
 # Player lives
 player_lives = 3
 
+
 # Bullet list
 bullets = []
 
@@ -77,6 +78,7 @@ while running:
 
              # Update enemy shooting timer
     enemy_shoot_timer += 1
+
 
     if enemy_shoot_timer >= enemy_shoot_delay:
         enemy_shoot_timer = 0
@@ -170,6 +172,7 @@ while running:
 
         if enemy_bullet_rect.colliderect(player_rect):
             player_lives -= 1
+            player_x = 250
             print("Player hit!")
             enemy_bullets.remove(bullet)
 

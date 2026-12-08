@@ -203,3 +203,12 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC070 | Third enemy hit | Player lives decrease from 1 to 0 | Passed |
 | TC071 | Multiple enemy hits | Each bullet reduces lives only once | Passed |
 | TC072 | Lives display | Lives counter updates after each hit | Passed |
+
+## Revision 21 - Player respawn 
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC073 | Player hit | Player loses one life when hit  | Passed |
+| TC074 | Player position reset | Player returns to the centre after being hit | Passed |
+| TC075 | Gameplay continuation | Game continues after player respawns | Passed |
+| TC076 | Repeated hits | Player can be hit and respawn multiple times | Passed |
