@@ -35,6 +35,9 @@ player_x = 250
 # Player lives
 player_lives = 3
 
+# Game over status
+game_over = False
+
 
 # Bullet list
 bullets = []
@@ -71,9 +74,9 @@ while running:
         if event.type == pygame.QUIT:
             running = False
 
-        # Fire bullet with Space
+                # Fire bullet with Space if game is not over
         if event.type == pygame.KEYDOWN:
-            if event.key == pygame.K_SPACE:
+            if event.key == pygame.K_SPACE and not game_over:
                 bullets.append([player_x, 420])
 
              # Update enemy shooting timer
@@ -100,14 +103,15 @@ while running:
     if invaders and min(invader[0] for invader in invaders) <= 0:
         invader_direction = 1
     
-    # Move player
-    keys = pygame.key.get_pressed()
+   # Move player if game is not over
+    if not game_over:
+        keys = pygame.key.get_pressed()
 
-    if keys[pygame.K_LEFT] and player_x > 25:
-        player_x -= 5
+        if keys[pygame.K_LEFT] and player_x > 25:
+            player_x -= 5
 
-    if keys[pygame.K_RIGHT] and player_x < 475:
-        player_x += 5
+        if keys[pygame.K_RIGHT] and player_x < 475:
+            player_x += 5
 
           # Move bullets upwards
     bullet_rects = []
@@ -127,6 +131,12 @@ while running:
 
     # Background
     screen.fill(BACKGROUND)
+
+    # Display Game Over message
+    if game_over:
+        game_over_font = pygame.font.Font(None, 60)
+        game_over_text = game_over_font.render("GAME OVER", True, (255, 80, 80))
+        screen.blit(game_over_text, (105, 220))
 
         # Display player lives
     font = pygame.font.Font(None, 30)
@@ -175,6 +185,9 @@ while running:
             player_x = 250
             print("Player hit!")
             enemy_bullets.remove(bullet)
+
+            if player_lives <= 0:
+                game_over = True
 
             
 

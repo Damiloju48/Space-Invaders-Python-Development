@@ -221,3 +221,15 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC078 | Invader movement | Invaders move and change direction at screen edges | Passed |
 | TC079 | Destroy all invaders | Game does not crash when invader list is empty | Passed |
 | TC080 | Game loop | Game continues running normally | Passed |
+
+## Revision 23 - Game Over Screen
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC081 | Initialise game | Player starts with 3 lives | Passed |
+| TC082 | Lose lives | Each enemy bullet hit removes one life | Passed |
+| TC083 | Game over condition | Game over activates when lives reach zero | Passed |
+| TC084 | Game over message | GAME OVER appears on screen | Passed |
+| TC085 | Movement restriction | Player cannot move after game over | Passed |
+| TC086 | Shooting restriction | Player cannot shoot after game over | Passed |
+| TC087 | Game stability | Game window remains open after game over | Passed |
