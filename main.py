@@ -92,12 +92,12 @@ while running:
     for invader in invaders:
         invader[0] += invader_speed * invader_direction
 
-    # Check right edge
-    if max(invader[0] for invader in invaders) >= WIDTH - 50:
+    # Check right edge if invaders remain
+    if invaders and max(invader[0] for invader in invaders) >= WIDTH - 50:
         invader_direction = -1
 
-    # Check left edge
-    if min(invader[0] for invader in invaders) <= 0:
+    # Check left edge if invaders remain
+    if invaders and min(invader[0] for invader in invaders) <= 0:
         invader_direction = 1
     
     # Move player

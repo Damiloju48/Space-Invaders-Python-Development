@@ -212,3 +212,12 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC074 | Player position reset | Player returns to the centre after being hit | Passed |
 | TC075 | Gameplay continuation | Game continues after player respawns | Passed |
 | TC076 | Repeated hits | Player can be hit and respawn multiple times | Passed |
+
+## Revision 22 - Fix Invader Edge Detection
+
+| Test ID | Test | Expected Result | Actual Result |
+|---|---|---|---|
+| TC077 | Game launch | Game displays correctly | Passed |
+| TC078 | Invader movement | Invaders move and change direction at screen edges | Passed |
+| TC079 | Destroy all invaders | Game does not crash when invader list is empty | Passed |
+| TC080 | Game loop | Game continues running normally | Passed |
