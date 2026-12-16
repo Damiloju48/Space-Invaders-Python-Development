@@ -1,5 +1,6 @@
 
 import pygame
+import random
 
 # Screen settings using constants to make the dimensions the same thorughout and easy to change
 WIDTH = 500
@@ -55,20 +56,27 @@ enemy_shoot_timer = 0
 enemy_shoot_delay = 60
 
 # Invader positions using lists. Each invader has it's own X and Y cooordinates stored in a nested list. Append method adds new invaders to the list. I used a list because the number of invaders can change during the game.
+# Create invaders in rows and columns
 invaders = []
-invaders.append([100, 80])
-invaders.append([180, 80])
-invaders.append([260, 80])
-invaders.append([340, 80])
-invaders.append([420, 80])
+alien_images = []
+
+# Store the three alien types in row order
+alien_types = [alien_squid, alien_crab, alien_octopus]
+
+# Create three rows with five aliens in each row
+for row in range(3):
+    for column in range(5):
+        x = 70 + column * 85
+        y = 70 + row * 65
+
+        invaders.append([x, y])
+        alien_images.append(alien_types[row])
 
 # Invader movement settings again using varuables 
 invader_speed = 1
 invader_direction = 1
 
-# Alien images for each invader - I used a list to associate an image with each invader.
-# This allows the game to display different alien types
-alien_images = [alien_crab, alien_squid, alien_octopus, alien_crab, alien_squid]
+
 
 # I used a Boolean variable to control whether the main game loop should continue
 running = True
@@ -85,17 +93,31 @@ while running:
                 bullets.append([player_x, 420])
 
              # Update enemy shooting timer - I increase the timer by one during each game loop
-    enemy_shoot_timer += 1
+        # Update enemy shooting timer
+        enemy_shoot_timer += 1
 
-  # I used a conditional statement to compare the timer against the shooting delay. Checks whether it is time for the enemies to shoot 
-    if enemy_shoot_timer >= enemy_shoot_delay:
-        enemy_shoot_timer = 0
+        if enemy_shoot_timer >= enemy_shoot_delay:
+            enemy_shoot_timer = 0
 
- # Check that at least one invader remains before selecting a shooter.
-        # I used len() to find how many invaders are still in the list.
-        if len(invaders) > 0:
-            shooter = invaders[0]
-            enemy_bullets.append([shooter[0] + 25, shooter[1] + 50])
+            # Find aliens that can shoot from the front row
+            front_row_aliens = []
+
+            for invader in invaders:
+                blocked = False
+
+                for other_invader in invaders:
+                    if (other_invader[0] == invader[0] and
+                            other_invader[1] < invader[1]):
+                        blocked = True
+                        break
+
+                if not blocked:
+                    front_row_aliens.append(invader)
+
+            # Select a random front-row alien to shoot
+            if front_row_aliens:
+                shooter = random.choice(front_row_aliens)
+                enemy_bullets.append([shooter[0] + 25, shooter[1] + 50])
      
      
        # Move invaders

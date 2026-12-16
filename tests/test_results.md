@@ -233,3 +233,16 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC085 | Movement restriction | Player cannot move after game over | Passed |
 | TC086 | Shooting restriction | Player cannot shoot after game over | Passed |
 | TC087 | Game stability | Game window remains open after game over | Passed |
+
+## Revision 2 – Alien Formation and Enemy Shooting
+
+### Testing
+
+| Test | Expected Result | Status |
+|---|---|---|
+| Alien formation | 15 aliens appear in three rows of five | PASS |
+| Alien designs | Three different alien designs are displayed | PASS |
+| Alien movement | Aliens move horizontally across the screen | PASS |
+| Random enemy shooting | Random eligible front-row aliens fire bullets | PENDING |
+| Front-row shooting restriction | Aliens behind the front row cannot shoot through aliens in front | PENDING |
+
