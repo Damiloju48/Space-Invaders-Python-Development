@@ -281,3 +281,22 @@ The cannon appeared correctly near the bottom centre of the game window.
 
 ### Outcome
 The updated alien sprites display consistently across all three rows. The game was launched successfully and the updated formation was visually checked.
+
+## Final Requirement 2 Testing
+
+| Test | Expected Result | Result |
+|---|---|---|
+| Continuous player shooting | Player can fire multiple bullets continuously | PASS |
+| Player bullet movement | Bullets travel upwards | PASS |
+| Collision detection | Invaders disappear when hit | PASS |
+| Enemy shooting | Invaders fire bullets towards the player | PASS |
+| Enemy shooting logic | Only the lowest surviving invader in each column can shoot | PASS |
+| Player loses lives | Lives decrease when hit by an enemy bullet | PASS |
+| Player respawns | Player returns to the centre after being hit | PASS |
+| Game Over | Game Over message appears when lives reach zero | PASS |
+
+### Final Outcome
+
+All functionality associated with Requirement 2 was implemented and tested successfully.
+
+The player can shoot multiple bullets, destroy invaders through collision detection, lose lives when hit by enemy bullets, and respawn at the centre of the screen. When all lives are lost, the Game Over message is displayed.
