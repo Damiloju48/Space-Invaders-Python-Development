@@ -53,7 +53,7 @@ enemy_bullets = []
 
 # Enemy shooting settings using varuiables to control how often the enemies shoot
 enemy_shoot_timer = 0
-enemy_shoot_delay = 60
+enemy_shoot_delay = 45
 
 # Invader positions using lists. Each invader has it's own X and Y cooordinates stored in a nested list. Append method adds new invaders to the list. I used a list because the number of invaders can change during the game.
 # Create invaders in rows and columns
@@ -87,40 +87,38 @@ while running:
         if event.type == pygame.QUIT:
             running = False
 
-                # Fire bullet with Space if game is not over
+        # Fire bullet with Space if game is not over
         if event.type == pygame.KEYDOWN:
             if event.key == pygame.K_SPACE and not game_over:
                 bullets.append([player_x, 420])
 
-             # Update enemy shooting timer - I increase the timer by one during each game loop
-        # Update enemy shooting timer
-        enemy_shoot_timer += 1
+    # Update enemy shooting timer once per game frame
+    enemy_shoot_timer += 1
 
-        if enemy_shoot_timer >= enemy_shoot_delay:
-            enemy_shoot_timer = 0
+    if enemy_shoot_timer >= enemy_shoot_delay:
+        enemy_shoot_timer = 0
 
-            # Find aliens that can shoot from the front row
-            front_row_aliens = []
+        # Find aliens that can shoot from the front row
+        front_row_aliens = []
 
-            for invader in invaders:
-                blocked = False
+        for invader in invaders:
+            blocked = False
 
-                for other_invader in invaders:
-                    if (other_invader[0] == invader[0] and
-                            other_invader[1] < invader[1]):
-                        blocked = True
-                        break
+            for other_invader in invaders:
+                if (other_invader[0] == invader[0] and
+                        other_invader[1] > invader[1]):
+                    blocked = True
+                    break
 
-                if not blocked:
-                    front_row_aliens.append(invader)
+            if not blocked:
+                front_row_aliens.append(invader)
 
-            # Select a random front-row alien to shoot
-            if front_row_aliens:
-                shooter = random.choice(front_row_aliens)
-                enemy_bullets.append([shooter[0] + 25, shooter[1] + 50])
-     
-     
-       # Move invaders
+        # Select a random front-row alien to shoot
+        if front_row_aliens:
+            shooter = random.choice(front_row_aliens)
+            enemy_bullets.append([shooter[0] + 25, shooter[1] + 50])
+
+    # Move invaders
        # I used a for loop to update every invader's horizontal position.
     # Multiplying the speed by the direction determines which way they move
     for invader in invaders:

@@ -234,7 +234,7 @@ The cannon appeared correctly near the bottom centre of the game window.
 | TC086 | Shooting restriction | Player cannot shoot after game over | Passed |
 | TC087 | Game stability | Game window remains open after game over | Passed |
 
-## Revision 2 – Alien Formation and Enemy Shooting
+## Revision 24 – Alien Formation and Enemy Shooting
 
 ### Testing
 
@@ -246,3 +246,19 @@ The cannon appeared correctly near the bottom centre of the game window.
 | Random enemy shooting | Random eligible front-row aliens fire bullets | PENDING |
 | Front-row shooting restriction | Aliens behind the front row cannot shoot through aliens in front | PENDING |
 
+### Revision 25 – Enemy Shooting Logic and Firing Speed
+
+| Test | Expected Result | Result |
+|---|---|---|
+| Enemy shooting | Aliens fire bullets towards the player | PASS |
+| Front-row shooting | Only the lowest surviving alien in each column can shoot | PASS |
+| Alien blocking | Aliens behind the front row cannot shoot through other aliens | PASS |
+| Shooting frequency | Enemy bullets fire at a manageable rate | PASS |
+
+**Changes made:**
+- Corrected enemy shooting logic.
+- Restricted shooting to the lowest surviving alien in each column.
+- Adjusted enemy shooting delay from 10 to 45.
+- Tested and improved enemy shooting behaviour.
+
+**Outcome:** Enemy shooting behaviour improved and tested successfully.
