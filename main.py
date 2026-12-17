@@ -26,9 +26,9 @@ alien_squid = alien_squid.subsurface(alien_squid.get_bounding_rect()).copy()
 alien_octopus = alien_octopus.subsurface(alien_octopus.get_bounding_rect()).copy()
 
 # Resize all aliens to the same dimensions
-alien_crab = pygame.transform.scale(alien_crab, (35, 35))
-alien_squid = pygame.transform.scale(alien_squid, (35, 35))
-alien_octopus = pygame.transform.scale(alien_octopus, (35, 35))
+alien_crab = pygame.transform.scale(alien_crab, (30, 30))
+alien_squid = pygame.transform.scale(alien_squid, (30, 30))
+alien_octopus = pygame.transform.scale(alien_octopus, (30, 30))
 
 
 # Create the game window using the screen width and height constants
