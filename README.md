@@ -19,17 +19,20 @@ specified in the COM4008 assignment brief.
 - Visual Studio Code
 - GitHub
 
-## Requirement Allocation
-Individual project – one requirement to be selected.
-
-Chosen Requirement : "The defender (player) should be able to shoot multiple bullets continuously.
-Implement collision detection so that invaders are destroyed when successfully shot by the player,
-and that the player loses a life and respawns (until run out of lives) when shot by an invader."
+## Project Objectives
+To implement, develop and test the selected requirement
+specified in the COM4008 assignment brief.
 
 ## Development Progress
-Development progress, testing and changes will be
-recorded through GitHub commits.
+The game was developed incrementally, with changes,
+improvements and debugging recorded through GitHub commits.
 
 ## Testing
-Testing will be documented throughout development,
-including test scenarios, results and any issues identified.
+Testing was carried out throughout development to verify
+the implemented functionality. Test scenarios, results
+and issues encountered are documented in the GitHub Wiki.
+
+## Project Documentation
+Further information about the development process,
+implementation, issue tracking and testing can be found
+in the repository Wiki.
