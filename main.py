@@ -13,16 +13,22 @@ BULLET_COLOUR = (255, 255, 255)
 
 # Initialise Pygame so its features can be used in the game
 pygame.init()
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
 
-# Load alien images using variables to store the different alien images so they can be accessed later
-alien_crab = pygame.image.load("images/alien_crab.png")
-alien_squid = pygame.image.load("images/alien_squid.png")
-alien_octopus = pygame.image.load("images/Alien.png")
+# Load alien images
+alien_crab = pygame.image.load("images/alien_crab.png").convert_alpha()
+alien_squid = pygame.image.load("images/alien_squid.png").convert_alpha()
+alien_octopus = pygame.image.load("images/Alien.png").convert_alpha()
 
-# Resize alien images using Pygame's scale function to make the images fit the size needed in the game
-alien_crab = pygame.transform.scale(alien_crab, (50, 50))
-alien_squid = pygame.transform.scale(alien_squid, (55, 55))
-alien_octopus = pygame.transform.scale(alien_octopus, (55, 55))
+# Crop transparent space around the alien artwork
+alien_crab = alien_crab.subsurface(alien_crab.get_bounding_rect()).copy()
+alien_squid = alien_squid.subsurface(alien_squid.get_bounding_rect()).copy()
+alien_octopus = alien_octopus.subsurface(alien_octopus.get_bounding_rect()).copy()
+
+# Resize all aliens to the same dimensions
+alien_crab = pygame.transform.scale(alien_crab, (35, 35))
+alien_squid = pygame.transform.scale(alien_squid, (35, 35))
+alien_octopus = pygame.transform.scale(alien_octopus, (35, 35))
 
 
 # Create the game window using the screen width and height constants

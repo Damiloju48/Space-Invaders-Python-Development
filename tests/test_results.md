@@ -262,3 +262,22 @@ The cannon appeared correctly near the bottom centre of the game window.
 - Tested and improved enemy shooting behaviour.
 
 **Outcome:** Enemy shooting behaviour improved and tested successfully.
+
+## Revision 26 – Final Alien Sprite Size Testing
+
+### Changes Made
+- Adjusted all three alien image sizes to 35 x 35 pixels.
+- Ensured all three alien types appear consistent in size.
+- Improved the overall appearance and alignment of the alien formation.
+
+### Testing Results
+
+| Test | Expected Result | Result |
+|---|---|---|
+| Alien size consistency | All three alien types appear the same size | PASS |
+| Alien formation | All 15 aliens display in three rows of five | PASS |
+| Alien appearance | All three alien types remain recognisable | PASS |
+| Game window | Game launches successfully after the changes | PASS |
+
+### Outcome
+The updated alien sprites display consistently across all three rows. The game was launched successfully and the updated formation was visually checked.
