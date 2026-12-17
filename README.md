@@ -9,15 +9,19 @@ COM4008 - Programming Concepts
 This project involves the development and improvement
 of a Space Invaders game using Python and Pygame.
 
-## Project Objectives
-To implement, develop and test one of the requirements
-specified in the COM4008 assignment brief.
-
 ## Development Environment
 - Python 3.12
 - Pygame
 - Visual Studio Code
 - GitHub
+
+- ## Requirement Allocation
+
+This was an individual project, completed independently.
+
+**Allocated Requirement: Requirement 2 – Player Shooting, Collisions and Lives.**
+
+The selected requirement involved implementing continuous player shooting, allowing multiple bullets on screen, detecting collisions between player bullets and invaders, destroying invaders when hit, and implementing a player lives and respawning system when hit by enemy bullets.
 
 ## Project Objectives
 To implement, develop and test the selected requirement
